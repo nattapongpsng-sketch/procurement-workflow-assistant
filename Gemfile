@@ -54,7 +54,7 @@ group :development do
   gem "web-console"
 end
 
-gem "view_component", "~> 4.24"
+gem "view_component", "~> 4.25"
 gem "sablon", "~> 0.4.4"
 
 gem "rspec-rails", "~> 8.1", groups: [ :development, :test ]
